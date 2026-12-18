@@ -1,0 +1,25 @@
+# Data that is downloaded or generated
+data/raw/
+data/processed/
+*.zip
+
+# Run outputs that are regenerated (main results, figures and checkpoints are tracked)
+results/experiments/*/figures/
+results/ablation/*/figures/
+results/ablation/*/*.pt
+results/ablation/*/graph.pkl
+results/experiments/*/*.pt
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

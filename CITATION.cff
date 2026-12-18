@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "3D-SoilNet: graph attention networks for 3D soil moisture reconstruction from sparse sensors"
+authors:
+  - family-names: Kapur
+    given-names: Rishit
+repository-code: "https://github.com/kaqtion/3D-Soilnet"
+license: MIT
+keywords:
+  - graph neural networks
+  - GATv2
+  - soil moisture
+  - spatial interpolation
+  - PyTorch Geometric
+references:
+  - type: dataset
+    title: "Data from: A field-scale sensor network data set for monitoring and modeling the spatial and temporal variation of soil moisture in a dryland agricultural field"
+    authors:
+      - family-names: Gasch
+        given-names: Caley
+      - family-names: Brown
+        given-names: David
+    year: 2017
+    doi: 10.15482/USDA.ADC/1349683
